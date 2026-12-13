@@ -1,0 +1,113 @@
+# Private Transaction Ledger (GIT-IGNORED — never commit to Git)
+# Append-only trade ledger per specs/01_data_state.md Section 6.4.
+# Fill in exact NBP D-1 FX rates, fees, and PLN amounts from broker/tax statements for PIT-38 FIFO calculations.
+
+schema_version: 1
+transactions:
+  - date: "2026-06-21"
+    ticker_id: "PLTK"
+    action: "SELL"
+    shares: 1300
+    price: 3.50
+    currency: "USD"
+    gross_amount: 4550.00
+    cost_basis: 4377.00
+    realized_pnl: 173.00
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "unknown"
+    decision_ref: null
+    note: "Seeded from portfolio_performance_comparison_2026-11-05.md (+3.95%)"
+
+  - date: "2026-07-14"
+    ticker_id: "JILL"
+    action: "SELL"
+    shares: 6
+    price: 16.30
+    currency: "USD"
+    gross_amount: 97.80
+    cost_basis: 94.56
+    realized_pnl: 3.24
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "unknown"
+    decision_ref: null
+    note: "Seeded from portfolio_performance_comparison_2026-11-05.md (+3.43%)"
+
+  - date: "2026-10-15"
+    ticker_id: "ANF"
+    action: "SELL"
+    shares: 12
+    price: 152.99
+    currency: "USD"
+    gross_amount: 1835.88
+    cost_basis: 861.42
+    realized_pnl: 974.46
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "unknown"
+    decision_ref: null
+    note: "Seeded from portfolio_performance_comparison_2026-11-05.md (+113.12%)"
+
+  - date: "2026-11-04"
+    ticker_id: "UHS"
+    action: "SELL"
+    shares: 4
+    price: 197.12
+    currency: "USD"
+    gross_amount: 788.48
+    cost_basis: 561.72
+    realized_pnl: 226.76
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "unknown"
+    decision_ref: null
+    note: "Seeded from portfolio_performance_comparison_2026-11-05.md (+40.37%)"
+
+  - date: "2026-11-04"
+    ticker_id: "BRKB"
+    action: "TRIM"
+    shares: 11
+    price: 559.89
+    currency: "USD"
+    gross_amount: 6158.80
+    cost_basis: 5027.64
+    realized_pnl: 1131.16
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "eToro"
+    decision_ref: "journal/2026-11-01-brkb-dcf-addendum.md"
+    note: "Closed 5 eToro lots dating back to 2024 (+22.48%)"
+
+  - date: "2026-11-18"
+    ticker_id: "ADYEN"
+    action: "BUY"
+    shares: 3
+    price: 848.00
+    currency: "EUR"
+    gross_amount: 2544.00
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    decision_ref: "journal/portfolio/ADYEN.md"
+    note: "Initial tranche"
+
+  - date: "2026-11-20"
+    ticker_id: "ADYEN"
+    action: "ADD"
+    shares: 6
+    price: 809.92
+    currency: "EUR"
+    gross_amount: 4859.52
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    decision_ref: "journal/portfolio/ADYEN.md"
+    note: "Second tranche (blended avg €822.61 across 9 shares; total €7,403.52)"
