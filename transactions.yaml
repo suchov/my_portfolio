@@ -4,6 +4,22 @@
 
 schema_version: 1
 transactions:
+  - date: "2026-01-27"
+    ticker_id: "ADM"
+    action: "BUY"
+    shares: 10
+    price: 26.44
+    currency: "GBP"
+    gross_amount: 264.40
+    fees: 8.33
+    fees_currency: "PLN"
+    nbp_d1_fx_rate: null
+    amount_pln: 1291.09
+    broker: "Trading 212"
+    order_id: "EO45700566024"
+    decision_ref: "journal/watchlist/ADM.md"
+    note: "Initial ADM lump-sum buy (p2,644.00; Stamp Duty zł 6.41 + FX fee zł 1.92; broker FX zł 1 = p20.6118)"
+
   - date: "2026-06-21"
     ticker_id: "PLTK"
     action: "SELL"
@@ -35,6 +51,37 @@ transactions:
     broker: "unknown"
     decision_ref: null
     note: "Seeded from portfolio_performance_comparison_2026-11-05.md (+3.43%)"
+
+  - date: "2026-09-24"
+    ticker_id: "AXP"
+    action: "BUY"
+    shares: 1
+    price: 301.70
+    currency: "USD"
+    gross_amount: 301.70
+    fees: 0.00
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO57812171181"
+    decision_ref: "journal/watchlist/AXP.md"
+    note: "Initial AXP buy (Limit $301.99, filled $301.70)"
+
+  - date: "2026-09-25"
+    ticker_id: "ADM"
+    action: "ADD"
+    shares: 2
+    price: 36.48
+    currency: "GBP"
+    gross_amount: 72.96
+    fees: 0.36
+    fees_currency: "GBP"
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO57857540914"
+    decision_ref: "journal/watchlist/ADM.md"
+    note: "ADM add (p3,648.00; Stamp Duty £0.36; total £73.32)"
 
   - date: "2026-10-15"
     ticker_id: "ANF"
@@ -84,19 +131,51 @@ transactions:
     decision_ref: "journal/2026-11-01-brkb-dcf-addendum.md"
     note: "Closed 5 eToro lots dating back to 2024 (+22.48%)"
 
-  - date: "2026-11-18"
+  - date: "2026-11-17"
     ticker_id: "ADYEN"
     action: "BUY"
     shares: 3
-    price: 848.00
+    price: 847.90
     currency: "EUR"
-    gross_amount: 2544.00
-    fees: null
+    gross_amount: 2543.70
+    fees: 0.00
     nbp_d1_fx_rate: null
     amount_pln: null
     broker: "Trading 212"
+    order_id: "EO60553013874"
     decision_ref: "journal/portfolio/ADYEN.md"
-    note: "Initial tranche"
+    note: "Initial tranche verified on T212 (limit €848.00, filled €847.90 at 16:46)"
+
+  - date: "2026-11-19"
+    ticker_id: "ADM"
+    action: "ADD"
+    shares: 20
+    price: 38.68
+    currency: "GBP"
+    gross_amount: 773.60
+    fees: 3.87
+    fees_currency: "GBP"
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO60655616076"
+    decision_ref: "journal/watchlist/ADM.md"
+    note: "ADM lump-sum add (p3,868.00; Stamp Duty £3.87; total £777.47)"
+
+  - date: "2026-11-19"
+    ticker_id: "AXP"
+    action: "ADD"
+    shares: 2
+    price: 312.80
+    currency: "USD"
+    gross_amount: 625.60
+    fees: 0.00
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO60655629726"
+    decision_ref: "journal/watchlist/AXP.md"
+    note: "AXP add (blended avg $309.10 across 3 shares)"
 
   - date: "2026-11-20"
     ticker_id: "ADYEN"
@@ -108,6 +187,105 @@ transactions:
     fees: null
     nbp_d1_fx_rate: null
     amount_pln: null
-    broker: "Trading 212"
+    broker: "verify_broker"
     decision_ref: "journal/portfolio/ADYEN.md"
-    note: "Second tranche (blended avg €822.61 across 9 shares; total €7,403.52)"
+    note: "Second tranche logged in journal (NOT found in Trading 212 Invest — verify broker)"
+
+  - date: "2026-11-20"
+    ticker_id: "SIGA"
+    action: "SELL"
+    shares: 150
+    price: 2.44
+    currency: "USD"
+    gross_amount: 366.00
+    cost_basis: 1010.00
+    realized_pnl: -644.00
+    fees: 0.00
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO60713912646"
+    decision_ref: null
+    note: "Tax-loss exit (-63.76%). Bought 50 sh on 2025-10-13 ($414.00) + 100 sh on 2025-12-02 ($596.00)."
+
+  - date: "2026-11-20"
+    ticker_id: "SSTK"
+    action: "SELL"
+    shares: 40
+    price: 2.47
+    currency: "USD"
+    gross_amount: 98.80
+    cost_basis: 837.00
+    realized_pnl: -738.20
+    fees: 0.00
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO60713913721"
+    decision_ref: null
+    note: "Tax-loss exit (-88.20%). Bought 20 sh on 2025-10-13 ($437.00) + 20 sh on 2025-11-20 ($400.00)."
+
+  - date: "2026-11-20"
+    ticker_id: "GRSD"
+    action: "SELL"
+    shares: 146
+    price: 0.4103
+    currency: "USD"
+    gross_amount: 59.90
+    cost_basis: 856.94
+    realized_pnl: -797.04
+    fees: 0.00
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO60713912770"
+    decision_ref: null
+    note: "Tax-loss exit (-93.01%). Bought 60 sh on 2025-10-13 ($453.60) + 86 sh on 2025-11-19 ($403.34)."
+
+  - date: "2026-11-20"
+    ticker_id: "BTMD"
+    action: "SELL"
+    shares: 150
+    price: 0.8164
+    currency: "USD"
+    gross_amount: 122.46
+    cost_basis: 430.50
+    realized_pnl: -308.04
+    fees: 0.00
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO60713923669"
+    decision_ref: null
+    note: "Tax-loss exit (-71.55%) in 2 fills: 106.9 @ $0.8151 ($87.13, -$219.67) + 43.1 @ $0.8197 ($35.33, -$88.37). Bought 150 sh on 2025-10-13 ($430.50)."
+
+  - date: "2026-11-20"
+    ticker_id: "PAAI"
+    action: "SELL"
+    shares: 90
+    price: 0.4274
+    currency: "USD"
+    gross_amount: 38.47
+    cost_basis: 419.67
+    realized_pnl: -381.20
+    fees: 0.00
+    nbp_d1_fx_rate: null
+    amount_pln: null
+    broker: "Trading 212"
+    order_id: "EO60713923765"
+    decision_ref: null
+    note: "Tax-loss exit (-90.83%). Bought 90 sh on 2025-10-13 ($419.67)."
+
+  - date: "2026-12-04"
+    ticker_id: "ADM"
+    action: "ADD_SUMMARY"
+    shares: 3.65148297
+    price: null
+    currency: "PLN"
+    gross_amount: 707.19
+    fees: null
+    nbp_d1_fx_rate: null
+    amount_pln: 707.19
+    broker: "Trading 212"
+    decision_ref: "journal/watchlist/ADM.md"
+    note: "Aggregate of 40 Spend & Invest Pie fractional auto-buys from 2026-08-03 through 2026-12-04"

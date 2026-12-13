@@ -4,7 +4,7 @@
 # Verify exact share counts, avg_cost, and cash balances against latest broker statements.
 
 schema_version: 1
-as_of: "2026-11-20"
+as_of: "2026-12-13"
 base_currency: "USD"
 tax_jurisdiction: "PL"
 capital_gains_tax_rate: 0.19
@@ -16,10 +16,10 @@ cash_reserves:
     purpose: "6 months living expenses (outside portfolio, untouchable)"
   broker_investable_cash:
     - broker: "Trading 212"
-      amount: 74726.22
+      amount: 82131.19
       currency: "PLN"
-      as_of: "2026-11-05"
-      note: "Main pot before Nov 18 & Nov 20 ADYEN fills (€7,403.52 total) — update from current T212 balance"
+      as_of: "2026-12-13"
+      note: "Main pot cash verified live on Trading 212 (total account value zł 489,914.37; invested zł 400,220.18; ~zł 7,563 in spending pot)"
     - broker: "Interactive Brokers"
       account_id: "U3527765"
       amount: 285.75
@@ -63,12 +63,18 @@ positions:
     role: "active_satellite"
     currency: "EUR"
     total_shares: 9
-    blended_avg_cost: 822.61
+    blended_avg_cost: 822.58
     lots_by_broker:
       - broker: "Trading 212"
-        shares: 9
-        avg_cost: 822.61
+        shares: 3
+        avg_cost: 847.90
         currency: "EUR"
+        note: "Verified live on T212 (filled 2026-11-17, Order EO60553013874)"
+      - broker: "verify_broker"
+        shares: 6
+        avg_cost: 809.92
+        currency: "EUR"
+        note: "Logged 2026-11-20 in journal/transactions — NOT in Trading 212 Invest; verify which broker holds this lot"
     journal_ref: "journal/portfolio/ADYEN.md"
 
   # --- Existing Multi-Broker Satellites (Snapshot as of 2026-11-05) ---
@@ -132,12 +138,21 @@ positions:
     eodhd_symbol: "ADM.LSE"
     role: "satellite"
     currency: "GBP"
-    total_shares: 12
-    blended_avg_cost: null
+    total_shares: 35.65148297
+    blended_avg_cost: 34.983
     lots_by_broker:
       - broker: "Trading 212"
-        shares: 12
+        account_type: "Invest (Direct)"
+        shares: 32
+        avg_cost: 34.983
         currency: "GBP"
+        note: "10 sh (2026-01-27 @ £26.44) + 2 sh (2026-09-25 @ £36.48) + 20 sh (2026-11-19 @ £38.68)"
+      - broker: "Trading 212"
+        account_type: "Invest (Spend & Invest Pie)"
+        shares: 3.65148297
+        avg_cost: 34.983
+        currency: "GBP"
+        note: "40 fractional auto-buys 2026-08-03 to 2026-12-04 totaling zł 707.19"
     journal_ref: "journal/watchlist/ADM.md"
 
   - ticker_id: "INTU"
@@ -177,12 +192,14 @@ positions:
     eodhd_symbol: "AXP.US"
     role: "satellite"
     currency: "USD"
-    total_shares: 1
-    blended_avg_cost: null
+    total_shares: 3
+    blended_avg_cost: 309.10
     lots_by_broker:
       - broker: "Trading 212"
-        shares: 1
+        shares: 3
+        avg_cost: 309.10
         currency: "USD"
+        note: "1 sh (2026-09-24 @ $301.70) + 2 sh (2026-11-19 @ $312.80)"
     journal_ref: "journal/watchlist/AXP.md"
 
   - ticker_id: "JPM"
@@ -219,38 +236,6 @@ positions:
         shares: 10
         currency: "USD"
 
-  # --- Speculative Microcaps (<1% each, Snapshot as of 2026-11-05) ---
-  - ticker_id: "SIGA"
-    eodhd_symbol: "SIGA.US"
-    role: "speculative"
-    currency: "USD"
-    total_shares: 150
-    lots_by_broker: [{ broker: "Trading 212", shares: 150, currency: "USD" }]
-
-  - ticker_id: "BTMD"
-    eodhd_symbol: "BTMD.US"
-    role: "speculative"
-    currency: "USD"
-    total_shares: 150
-    lots_by_broker: [{ broker: "Trading 212", shares: 150, currency: "USD" }]
-
-  - ticker_id: "GRSD"
-    eodhd_symbol: "GRSD.US"
-    role: "speculative"
-    currency: "USD"
-    total_shares: 146
-    lots_by_broker: [{ broker: "Trading 212", shares: 146, currency: "USD" }]
-
-  - ticker_id: "PAAI"
-    eodhd_symbol: "PAAI.US"
-    role: "speculative"
-    currency: "USD"
-    total_shares: 90
-    lots_by_broker: [{ broker: "Trading 212", shares: 90, currency: "USD" }]
-
-  - ticker_id: "SSTK"
-    eodhd_symbol: "SSTK.US"
-    role: "speculative"
-    currency: "USD"
-    total_shares: 40
-    lots_by_broker: [{ broker: "Trading 212", shares: 40, currency: "USD" }]
+  # --- Speculative Microcaps ---
+  # All 5 positions (SIGA, BTMD, GRSD, PAAI, SSTK) were fully liquidated on 2026-11-20 (Trading 212).
+  # See transactions.yaml and reports/portfolio_performance_comparison_2026-12-13.md for realized losses (-$2,868.48 total).
