@@ -1,6 +1,6 @@
 # Portfolio Performance & Benchmark Comparison (BRK.B)
 
-**Date:** December 13–14, 2026 *(Trading 212 live Dec 13; eToro & Interactive Brokers live Dec 14)*  
+**Date:** December 13–14, 2026 *(All 4 brokers verified live: Trading 212 Dec 13; eToro, IBKR & Freedom24 Dec 14)*  
 **Author:** Artem Sychov  
 **Repository:** [ai_augmented_investing](file:///Users/artemsychov/projects/ai_augmented_investing) (Private report in `my_portfolio/reports/`)  
 **Reporting Currency:** USD ($) & PLN (zł) *(Implied USD/PLN ≈ 4.1350 from T212 BRK.B valuation; up from 3.9125 on Nov 5)*  
@@ -161,23 +161,51 @@ Between November 5 and December 13, 2026, you executed a major **portfolio clean
 
 ---
 
-## 8. Global Multi-Broker Snapshot (BRK.B & Investable Cash)
+## 8. Freedom24 / Freedom Finance Account Breakdown (`freedom24.com` — Account `304797`, Live as of Dec 14, 2026)
 
-* **Global BRK.B Active Holdings (330 shares across 3 brokers):**
-  * **Trading 212 (144 sh):** $80,856.00 / **zł 334,339.56** *(avg $506.64; $561.50 spot, verified live Dec 13)*
-  * **Interactive Brokers `U3527765` (61 sh):** **$34,355.20** *(avg $434.13; $563.20 delayed, verified live Dec 14)*
-  * **Freedom Finance (125 sh):** ~$70,400.00 *(@ $563.20; share count per Nov 5 snapshot — refresh pending)*
-  * **Active BRK.B Total (330 sh):** **~$185,611 USD** (~**zł 767,502 PLN** @ 4.1350)
-* **Liquid Broker Cash Summary (All 3 Active Cash Brokers Verified Live Dec 13–14):**
-  * **Trading 212 Main Pot:** zł 82,131.19 (~$19,862.44 USD) *(Dec 13)*
-  * **eToro Available Cash:** $861.77 USD *(Dec 14)*
-  * **Interactive Brokers Settled Cash:** $279.60 USD *($99.63 USD + £139.63 GBP; Dec 14)*
-  * **Total Investable Broker Cash:** **~$21,004 USD** *(excluding $50,000 external emergency buffer)*
+* **Net Assets:** **$70,602.67 USD**
+* **Today's Change:** **+$242.50 (+0.35%)**
+* **All-Time Profit / Return:** **+$9,775.75 (+16.13%)**
+* **Cash Balance:** **$216.42 USD** *(€0.00 EUR; 0.31% of account)*
+
+### Active Freedom24 Holdings (Verified Live Dec 14, 2026)
+
+| Ticker | Shares | Entry Price | Current Price | Market Value (USD) | Unrealized Profit | Return % | Weight |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **BRK.B.US** | 125 | $484.88 | $563.09 | $70,386.25 | **+$9,775.75** | **+16.13%** | 99.69% |
+| **Cash (USD)** | — | — | — | $216.42 | — | — | 0.31% |
+| **Total** | — | — | — | **$70,602.67** | **+$9,775.75** | **+16.13%** | **100%** |
 
 ---
 
-## 9. Action Items / Open Reconciliation Checks
+## 9. Consolidated 4-Broker Portfolio Roll-Up (100% Live Coverage)
+
+### 9.1. Total Investable Portfolio Across All 4 Brokers
+
+| Brokerage / Account | Equities (USD) | Cash (USD) | Total Value (USD) | Share of Portfolio | Verified Date |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| **Trading 212 (`Invest`)** | $96,788.44 *(zł 400,220.18)* | $19,862.44 *(Main Pot zł 82,131.19)* + ~$1,829 *(Spending Pot)* | **$118,479.90** *(zł 489,914.37)* | 51.3% | Dec 13, 2026 |
+| **Freedom24 (`304797`)** | $70,386.25 | $216.42 | **$70,602.67** | 30.6% | Dec 14, 2026 |
+| **Interactive Brokers (`U3527765`)** | $34,491.10 | $279.60 *($99.63 + £139.63)* | **$34,787.45** *(Net Liq)* | 15.1% | Dec 14, 2026 |
+| **eToro** | $6,250.57 | $861.77 | **$7,112.33** | 3.1% | Dec 14, 2026 |
+| **Total Investable Portfolio** | **$207,916.36** | **$21,220.23** *(ex spending pot)* | **$230,982.35** *(~zł 955,112)* | **100%** | **Dec 13–14, 2026** |
+| *External Emergency Buffer* | — | *$50,000.00* | *$50,000.00* | *(untouchable)* | — |
+| **Total Liquid + Invested Net Worth** | — | — | **$280,982.35** | — | — |
+
+### 9.2. Global Berkshire Hathaway (`BRK.B`) Core Holding (330 Shares — Exact Cost Basis)
+
+| Brokerage | Account | Shares | Avg. Cost | Total Cost (USD) | Live Price | Market Value (USD) | Unrealized P&L | Return % |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Trading 212** | Invest | 144 | $506.64 | $72,956.16 | $561.50 | $80,856.00 | +$7,899.84 *(USD)* | +10.83% *(+22.47% PLN)* |
+| **Freedom24** | `304797` | 125 | $484.88 | $60,610.50 | $563.09 | $70,386.25 | +$9,775.75 | +16.13% |
+| **Interactive Brokers** | `U3527765` | 61 | $434.13 | $26,481.93 | $563.20 | $34,355.20 | +$7,873.31 | +29.73% |
+| **Active Total** | — | **330** | **$485.00** | **$160,048.59** | **~$562.42** | **$185,597.45** | **+$25,548.86** | **+15.96%** |
+
+* **Core vs. Satellite Allocation:** BRK.B represents **80.4%** of total investable portfolio value ($185.6k / $231.0k) and **89.3%** of invested equities ($185.6k / $207.9k), leaving **~9.2%** in investable broker cash ($21.2k) and **~9.7%** ($22.3k) in high-conviction satellites (ADBE, ADYEN, HRMY, ADM, GDDY, CROX, AXP, IT, CSGP, INTU, RMNI, JPM, III.L, WAGN).
+
+---
+
+## 10. Action Items / Open Reconciliation Checks
 
 1. **PIT-38 Exact PLN Calculation:** Populate `nbp_d1_fx_rate` and `amount_pln` in [transactions.yaml](../transactions.yaml) for all 10 closed 2026 positions (including the 2025 buy dates for SSTK, PAAI, BTMD, SIGA, and GRSD) before tax filing.
-2. **Refresh Freedom Finance:** Pull updated Dec balance & exact BRK.B cost basis for the 125 shares on Freedom Finance to complete 100% live multi-broker coverage.
-3. **Update `journal/portfolio/ADYEN.md` dates (optional):** Public journal prose currently references Nov 18 / Nov 20 entry dates; actual verified fill dates are **2026-11-17** (T212) and **2026-11-19** (eToro).
+2. **Update `journal/portfolio/ADYEN.md` dates (optional):** Public journal prose currently references Nov 18 / Nov 20 entry dates; actual verified fill dates are **2026-11-17** (T212) and **2026-11-19** (eToro).

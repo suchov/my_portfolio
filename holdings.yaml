@@ -31,6 +31,12 @@ cash_reserves:
       currency: "USD"
       as_of: "2026-12-14"
       note: "Verified live on eToro after deploying $5,344.35 into 5.999397 ADYEN.NV on 2026-11-19 (total account value $7,112.33)"
+    - broker: "Freedom Finance"
+      account_id: "304797"
+      amount: 216.42
+      currency: "USD"
+      as_of: "2026-12-14"
+      note: "Verified live on Freedom24 (Net assets $70,602.67)"
 
 positions:
   # --- Core Anchor ---
@@ -39,7 +45,7 @@ positions:
     role: "core_anchor"
     currency: "USD"
     total_shares: 330
-    blended_avg_cost: 495.29
+    blended_avg_cost: 485.00
     lots_by_broker:
       - broker: "Trading 212"
         account_type: "Invest"
@@ -47,10 +53,12 @@ positions:
         avg_cost: 506.64
         currency: "USD"
       - broker: "Freedom Finance"
+        account_id: "304797"
         account_type: "Invest"
         shares: 125
-        avg_cost: null   # fill in from broker statement
+        avg_cost: 484.88
         currency: "USD"
+        note: "Verified live on Freedom24 (Market Value $70,386.25; Unrealized P&L +$9,775.75 / +16.13% as of 2026-12-14)"
       - broker: "Interactive Brokers"
         account_id: "U3527765"
         shares: 61
