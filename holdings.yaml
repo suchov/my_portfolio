@@ -4,7 +4,7 @@
 # Verify exact share counts, avg_cost, and cash balances against latest broker statements.
 
 schema_version: 1
-as_of: "2026-12-13"
+as_of: "2026-12-14"
 base_currency: "USD"
 tax_jurisdiction: "PL"
 capital_gains_tax_rate: 0.19
@@ -18,18 +18,19 @@ cash_reserves:
     - broker: "Trading 212"
       amount: 82131.19
       currency: "PLN"
-      as_of: "2026-12-13"
+      as_of: "2026-12-14"
       note: "Main pot cash verified live on Trading 212 (total account value zł 489,914.37; invested zł 400,220.18; ~zł 7,563 in spending pot)"
     - broker: "Interactive Brokers"
       account_id: "U3527765"
-      amount: 285.75
+      amount: 279.60
       currency: "USD"
-      as_of: "2026-11-05"
+      as_of: "2026-12-14"
+      note: "Verified live on IBKR ($99.63 USD + £139.63 GBP settled cash; Net Liq $34,787.45)"
     - broker: "eToro"
-      amount: 6198.63
+      amount: 861.77
       currency: "USD"
-      as_of: "2026-11-05"
-      note: "Includes proceeds from 11 BRK.B shares sold 2026-11-04"
+      as_of: "2026-12-14"
+      note: "Verified live on eToro after deploying $5,344.35 into 5.999397 ADYEN.NV on 2026-11-19 (total account value $7,112.33)"
 
 positions:
   # --- Core Anchor ---
@@ -53,8 +54,9 @@ positions:
       - broker: "Interactive Brokers"
         account_id: "U3527765"
         shares: 61
-        avg_cost: null   # fill in from IBKR lot report (~+$9,058 unrealized as of 2026-11-05)
+        avg_cost: 434.13
         currency: "USD"
+        note: "Verified live on IBKR (Market Value $34,355.20; Unrealized P&L +$7,873.31 as of 2026-12-14)"
     journal_ref: "journal/portfolio/BRKB.md"
 
   # --- Active Satellites (Journal-Tracked) ---
@@ -62,7 +64,7 @@ positions:
     eodhd_symbol: "ADYEN.AS"
     role: "active_satellite"
     currency: "EUR"
-    total_shares: 9
+    total_shares: 8.999397
     blended_avg_cost: 822.58
     lots_by_broker:
       - broker: "Trading 212"
@@ -70,11 +72,11 @@ positions:
         avg_cost: 847.90
         currency: "EUR"
         note: "Verified live on T212 (filled 2026-11-17, Order EO60553013874)"
-      - broker: "verify_broker"
-        shares: 6
+      - broker: "eToro"
+        shares: 5.999397
         avg_cost: 809.92
         currency: "EUR"
-        note: "Logged 2026-11-20 in journal/transactions — NOT in Trading 212 Invest; verify which broker holds this lot"
+        note: "Verified live on eToro (opened 2026-11-19 15:43, $5,344.35 USD invested)"
     journal_ref: "journal/portfolio/ADYEN.md"
 
   # --- Existing Multi-Broker Satellites (Snapshot as of 2026-11-05) ---
@@ -207,10 +209,11 @@ positions:
     role: "satellite"
     currency: "USD"
     total_shares: 2
-    blended_avg_cost: null
+    blended_avg_cost: 225.815
     lots_by_broker:
       - broker: "eToro"
         shares: 2
+        avg_cost: 225.815
         currency: "USD"
 
   - ticker_id: "III"
@@ -218,23 +221,27 @@ positions:
     role: "satellite"
     currency: "GBP"
     total_shares: 12
-    blended_avg_cost: null
+    blended_avg_cost: 40.9667
     lots_by_broker:
       - broker: "eToro"
         shares: 12
+        avg_cost: 40.9667
         currency: "GBP"
+        note: "eToro avg open 4,096.67 GBX ($664.57 USD invested)"
 
   - ticker_id: "WAGN"
     eodhd_symbol: "WAGN.US"
     role: "satellite"
     currency: "USD"
     total_shares: 10
-    blended_avg_cost: null
+    blended_avg_cost: 14.10
     lots_by_broker:
       - broker: "Interactive Brokers"
         account_id: "U3527765"
         shares: 10
+        avg_cost: 14.10
         currency: "USD"
+        note: "Verified live on IBKR (Market Value $135.90; Unrealized P&L -$5.10 as of 2026-12-14)"
 
   # --- Speculative Microcaps ---
   # All 5 positions (SIGA, BTMD, GRSD, PAAI, SSTK) were fully liquidated on 2026-11-20 (Trading 212).

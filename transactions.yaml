@@ -177,19 +177,19 @@ transactions:
     decision_ref: "journal/watchlist/AXP.md"
     note: "AXP add (blended avg $309.10 across 3 shares)"
 
-  - date: "2026-11-20"
+  - date: "2026-11-19"
     ticker_id: "ADYEN"
     action: "ADD"
-    shares: 6
+    shares: 5.999397
     price: 809.92
     currency: "EUR"
-    gross_amount: 4859.52
+    gross_amount: 4859.03
     fees: null
     nbp_d1_fx_rate: null
     amount_pln: null
-    broker: "verify_broker"
+    broker: "eToro"
     decision_ref: "journal/portfolio/ADYEN.md"
-    note: "Second tranche logged in journal (NOT found in Trading 212 Invest — verify broker)"
+    note: "Verified live on eToro (opened 2026-11-19 15:43; $5,344.35 USD invested; combined ADYEN avg €822.58 across 8.999397 shares)"
 
   - date: "2026-11-20"
     ticker_id: "SIGA"

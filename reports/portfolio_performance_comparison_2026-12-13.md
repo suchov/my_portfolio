@@ -1,6 +1,6 @@
 # Portfolio Performance & Benchmark Comparison (BRK.B)
 
-**Date:** December 13, 2026  
+**Date:** December 13–14, 2026 *(Trading 212 live Dec 13; eToro & Interactive Brokers live Dec 14)*  
 **Author:** Artem Sychov  
 **Repository:** [ai_augmented_investing](file:///Users/artemsychov/projects/ai_augmented_investing) (Private report in `my_portfolio/reports/`)  
 **Reporting Currency:** USD ($) & PLN (zł) *(Implied USD/PLN ≈ 4.1350 from T212 BRK.B valuation; up from 3.9125 on Nov 5)*  
@@ -14,25 +14,27 @@ Between November 5 and December 13, 2026, you executed a major **portfolio clean
 
 1. **Full Liquidation of All 5 Speculative Microcaps (Tax-Loss Harvest on Nov 20, 2026):** Exited **SSTK**, **PAAI**, **BTMD**, **SIGA**, and **GRSD** in a single session, realizing **-$2,868.48** in total losses (**-$2,071.44** across SSTK/PAAI/BTMD/SIGA, plus **-$797.04** on GRSD). This fully offsets your earlier 2026 realized gains (**+$2,508.62**), bringing 2026 net realized P&L in USD terms to **-$359.86** ahead of Polish PIT-38 filing (exact PLN result subject to NBP D-1 FX rates).
 2. **Capital Deployed into High-Conviction Satellites:**
-   - **Adyen (`ADYEN`):** Opened position on Trading 212 on **17 Nov 2026** — **3 shares @ €847.90** (€2,543.70 total). *(Note: `transactions.yaml` also references a 6-share Nov 20 tranche at €809.92; that tranche is not in Trading 212 Invest and should be verified against IBKR/other brokers.)*
+   - **Adyen (`ADYEN`):** Built full **8.999397-share** position across two brokers (blended avg **€822.58**, total **€7,402.73**):
+     - **Trading 212:** **3 shares @ €847.90** on **17 Nov 2026** (€2,543.70).
+     - **eToro:** **5.999397 shares @ €809.92** on **19 Nov 2026** (€4,859.03 / $5,344.35 invested, funded from the Nov 4 BRK.B sale proceeds).
    - **Admiral Group (`ADM`):** Added **20 shares @ £38.68** on **19 Nov 2026** (£777.47 incl. £3.87 UK Stamp Duty), bringing total T212 exposure to **35.65148297 shares** (32 direct + 3.65148297 via 40 Spend & Invest auto-buys, blended avg **£34.983**).
    - **American Express (`AXP`):** Added **2 shares @ $312.80** on **19 Nov 2026** ($625.60), bringing total T212 holding to **3 shares** (avg **$309.10**).
 3. **Strong Trading 212 Performance Despite BRK.B Pullback:** Trading 212 account value grew to **zł 489,914.37** (vs. zł 470,258.78 on Nov 5), with **+25.3% YTD**, **+24.9% 1Y**, and **+34.7% since inception** (+zł 81,715.61 total return), while BRK.B spot eased from $582.64 to **$561.50** (+12.41% 1Y in USD).
 
 ---
 
-## 2. Head-to-Head Comparison: Trading 212 vs. BRK.B
+## 2. Head-to-Head Comparison: Portfolio vs. BRK.B
 
-| Time Horizon | Trading 212 Return (PLN) | Trading 212 Profit (PLN) | BRK.B Benchmark (Spot USD) | Notes |
+| Time Horizon | Trading 212 Return (PLN) | IBKR Return (USD, 98.8% BRK.B) | BRK.B Benchmark (Spot USD) | Verdict / Alpha |
 | :--- | :---: | :---: | :---: | :--- |
-| **1 Week** | **+2.4%** | +zł 12,222.63 | — | Strong weekly rebound |
-| **1 Month** | **+1.6%** | +zł 8,025.46 | ~-3.63% *(since Nov 5)* | FX tailwind (USD/PLN 3.91 → 4.14) + satellites |
-| **3 Months** | **+17.0%** | +zł 67,075.48 | — | Solid momentum |
-| **YTD (2026)** | **+25.3%** | +zł 88,379.04 | — | Up from +24.1% on Nov 5 |
-| **1 Year (1Y)** | **+24.9%** | +zł 86,729.85 | **+12.41%** *(+$61.98)* | **+12.49 pp ahead in PLN vs. BRK.B USD** |
-| **Since Inception (MAX)** | **+34.7%** | +zł 81,715.61 | +10.83% *(vs. T212 $506.64 cost)* | Up from +33.8% on Nov 5 |
+| **1 Week** | **+2.4%** *(+zł 12,222.63)* | **-2.21%** *(-$785.02)* | — | **Portfolio leads (+4.61 pp)** |
+| **1 Month** | **+1.6%** *(+zł 8,025.46)* | **-4.96%** *(-$1,817.29)* | ~-3.63% *(since Nov 5)* | **Portfolio leads (+6.56 pp; FX + satellites)** |
+| **3 Months** | **+17.0%** *(+zł 67,075.48)* | **+10.90%** *(+$3,418.08)* | — | **Portfolio leads (+6.10 pp)** |
+| **YTD (2026)** | **+25.3%** *(+zł 88,379.04)* | **+12.24%** *(+$3,793.90)* | — | **Portfolio wins (+13.06 pp)** |
+| **1 Year (1Y)** | **+24.9%** *(+zł 86,729.85)* | **+12.87%** *(+$3,967.57)* | **+12.41%** *(+$61.98)* | **Portfolio wins (+12.03 to +12.49 pp)** |
+| **Since Inception** | **+34.7%** *(+zł 81,715.61)* | **+191.48%** *(+$22,852.61)* | +10.83% *(vs. T212 $506.64 cost)* | **Strong compounding across both accounts** |
 
-*Note: Trading 212 returns are in PLN (incorporating equities, FX moves, and cash interest). IBKR, Freedom Finance, and eToro were not refreshed in this Dec 13 session — see Section 6 for last-verified Nov 5 balances.*
+*Note: Trading 212 returns are in PLN (incorporating equities, FX tailwind as USD/PLN rose from 3.9125 to ~4.1350, and cash interest). IBKR returns reflect pure USD performance (98.8% BRK.B, delayed market data as of Dec 14).*
 
 ---
 
@@ -75,12 +77,12 @@ Between November 5 and December 13, 2026, you executed a major **portfolio clean
 | 2026-11-19 16:29 | Limit Buy | 2 | $312.80 | $0.00 | **$625.60** | `EO60655629726` |
 | **Total** | — | **3** | **$309.10 avg** | **$0.00** | **$927.30** | — |
 
-### 4.2. Adyen (`ADYEN`) — 3 shares on Trading 212 (avg €847.90)
-| Date & Time | Type | Shares | Fill Price | Fees | Total Paid | Order ID |
-| :--- | :--- | ---: | ---: | ---: | ---: | :--- |
-| 2026-11-17 16:46 | Limit Buy *(limit €848.00)* | 3 | €847.90 | €0.00 | **€2,543.70** | `EO60553013874` |
-
-> **Reconciliation Note:** Prior notes logged this tranche as `2026-11-18` @ `€848.00` (the limit price) and also referenced a 6-share add on `2026-11-20` @ `€809.92` (`€4,859.52`). Trading 212 only contains the 3-share fill on **2026-11-17 @ €847.90**; confirm which broker holds the 6-share Nov 20 tranche.
+### 4.2. Adyen (`ADYEN`) — 8.999397 shares total across Trading 212 + eToro (avg €822.58)
+| Date & Time | Broker | Type | Shares | Fill Price | Fees | Total Paid | Order ID |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
+| 2026-11-17 16:46 | Trading 212 | Limit Buy *(limit €848.00)* | 3.000000 | €847.90 | €0.00 | **€2,543.70** | `EO60553013874` |
+| 2026-11-19 15:43 | eToro | Market/Manual Buy | 5.999397 | €809.92 | *(incl. in FX)* | **€4,859.03** *($5,344.35)* | — |
+| **Total** | **T212 + eToro** | — | **8.999397** | **€822.58 avg** | — | **€7,402.73** | — |
 
 ### 4.3. Admiral Group (`ADM`) — 35.65148297 shares total (avg £34.983 / p3,498.3)
 
@@ -123,19 +125,59 @@ Between November 5 and December 13, 2026, you executed a major **portfolio clean
 
 ---
 
-## 6. Global Multi-Broker Snapshot (BRK.B & Other Accounts)
+## 6. eToro Account Breakdown (`etoro.com` — Live as of Dec 14, 2026)
 
-* **Global BRK.B Active Holdings (330 shares @ $561.50 spot):**
-  * **Trading 212 (144 sh):** $80,856.00 / **zł 334,339.56** *(verified live Dec 13)*
-  * **Freedom Finance (125 sh):** ~$70,187.50 *(share count per Nov 5 snapshot)*
-  * **Interactive Brokers `U3527765` (61 sh):** ~$34,251.50 *(share count per Nov 5 snapshot; also holds 10 WAGN + $285.75 cash as of Nov 5)*
-  * **Active BRK.B Total (330 sh):** **$185,295.00 USD** (~**zł 766,195 PLN** @ 4.1350)
-* **eToro (per Nov 5 snapshot — refresh pending):** $6,198.63 cash + 2 JPM + 12 III.L.
+* **Total Account Value:** **$7,112.33 USD** *(vs. $7,340.10 on Nov 5)*
+* **Total Available Cash:** **$861.77 USD** *(down from $6,198.63 on Nov 5 after deploying $5,344.35 into Adyen on Nov 19)*
+* **Total Invested Capital:** **$6,460.55 USD**
+* **Unrealized Profit/Loss:** **-$209.99 USD** *(-3.25% on invested capital)*
+
+### Active eToro Holdings (Verified Live Dec 14, 2026)
+
+| Ticker | Company | Units | Avg. Open | Current Price | Invested (USD) | Net Value (USD) | Unrealized P/L | Return % | Notes |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **ADYEN.NV** | Adyen NV | 5.999397 | €809.92 | €810.10 | $5,344.35 | $5,229.24 | **-$115.11** | **-2.15%** | **NEW** (opened 2026-11-19 15:43); P/L reflects USD/EUR FX & conversion spread |
+| **JPM** | JPMorgan Chase & Co | 2.00 | $225.815 | $305.67 | $451.63 | $611.34 | **+$159.71** | **+35.36%** | Unchanged (2 sh) |
+| **III.L** | 3i Group PLC | 12.00 | £40.9667 *(4,096.67p)* | £26.51 *(2,651.00p)* | $664.57 | $409.99 | **-$254.58** | **-38.31%** | Unchanged (12 sh) |
+| **Total Equities** | **3 positions** | — | — | — | **$6,460.55** | **$6,250.57** | **-$209.99** | **-3.25%** | + $861.77 cash = **$7,112.33** total |
 
 ---
 
-## 7. Action Items / Open Reconciliation Checks
+## 7. Interactive Brokers Account Breakdown (`interactivebrokers.ie` — Account `U3527765`, Live as of Dec 14, 2026)
 
-1. **Verify the other 6 ADYEN shares:** Confirm whether the `2026-11-20` 6-share ADYEN buy (€809.92) was executed on IBKR, Freedom Finance, or eToro, and update [holdings.yaml](../holdings.yaml) and [transactions.yaml](../transactions.yaml).
-2. **PIT-38 Exact PLN Calculation:** Populate `nbp_d1_fx_rate` and `amount_pln` in [transactions.yaml](../transactions.yaml) for all 10 closed 2026 positions (including the 2025 buy dates for SSTK, PAAI, BTMD, SIGA, and GRSD) before tax filing.
-3. **Refresh Non-T212 Brokers:** Pull updated Dec balances for IBKR (`U3527765`), Freedom Finance, and eToro when ready for a full cross-broker net-worth roll-up.
+* **Net Liquidity Value:** **$34,787.45 USD** *(vs. $35,976.72 on Nov 5)*
+* **Unrealized P&L:** **+$7,884.96 USD** *(vs. +$9,058.22 on Nov 5; Realized P&L: $0.00)*
+* **Settled Cash / Buying Power:** **$279.60 USD** *(broken down as **$99.63 USD** + **£139.63 GBP**)*
+* **Performance (USD):** **-2.21% (1W)** | **-4.96% (1M)** | **+10.90% (3M)** | **+12.24% (YTD)** | **+12.87% (1Y)** | **+191.48% Since Inception** (+$22,852.61)
+
+### Active IBKR Holdings (Verified Live Dec 14, 2026)
+
+| Ticker | Company | Shares | Avg. Price | Implied Price | Market Value (USD) | Unrealized P&L | Return % | Weight |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **BRK B** | Berkshire Hathaway Inc. Class B | 61 | $434.13 | $563.20 | $34,355.20 | **+$7,873.31** | **+29.73%** | 98.8% |
+| **WAGN** | Pabrai Wagons ETF | 10 | $14.10 | $13.59 | $135.90 | **-$5.10** | **-3.62%** | 0.4% |
+| **Cash** | USD ($99.63) + GBP (£139.63) | — | — | — | $279.60 | — | — | 0.8% |
+| **Total** | **Account `U3527765`** | — | — | — | **$34,787.45** *(Net Liq)* | **+$7,884.96** | — | **100%** |
+
+---
+
+## 8. Global Multi-Broker Snapshot (BRK.B & Investable Cash)
+
+* **Global BRK.B Active Holdings (330 shares across 3 brokers):**
+  * **Trading 212 (144 sh):** $80,856.00 / **zł 334,339.56** *(avg $506.64; $561.50 spot, verified live Dec 13)*
+  * **Interactive Brokers `U3527765` (61 sh):** **$34,355.20** *(avg $434.13; $563.20 delayed, verified live Dec 14)*
+  * **Freedom Finance (125 sh):** ~$70,400.00 *(@ $563.20; share count per Nov 5 snapshot — refresh pending)*
+  * **Active BRK.B Total (330 sh):** **~$185,611 USD** (~**zł 767,502 PLN** @ 4.1350)
+* **Liquid Broker Cash Summary (All 3 Active Cash Brokers Verified Live Dec 13–14):**
+  * **Trading 212 Main Pot:** zł 82,131.19 (~$19,862.44 USD) *(Dec 13)*
+  * **eToro Available Cash:** $861.77 USD *(Dec 14)*
+  * **Interactive Brokers Settled Cash:** $279.60 USD *($99.63 USD + £139.63 GBP; Dec 14)*
+  * **Total Investable Broker Cash:** **~$21,004 USD** *(excluding $50,000 external emergency buffer)*
+
+---
+
+## 9. Action Items / Open Reconciliation Checks
+
+1. **PIT-38 Exact PLN Calculation:** Populate `nbp_d1_fx_rate` and `amount_pln` in [transactions.yaml](../transactions.yaml) for all 10 closed 2026 positions (including the 2025 buy dates for SSTK, PAAI, BTMD, SIGA, and GRSD) before tax filing.
+2. **Refresh Freedom Finance:** Pull updated Dec balance & exact BRK.B cost basis for the 125 shares on Freedom Finance to complete 100% live multi-broker coverage.
+3. **Update `journal/portfolio/ADYEN.md` dates (optional):** Public journal prose currently references Nov 18 / Nov 20 entry dates; actual verified fill dates are **2026-11-17** (T212) and **2026-11-19** (eToro).
