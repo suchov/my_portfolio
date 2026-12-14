@@ -45,7 +45,7 @@ Between November 5 and December 13, 2026, you executed a major **portfolio clean
 * **Total Return (All-Time):** **+zł 81,715.61 (+34.7%)**
 * **Realised Profit/Loss (All-Time Orders):** **+zł 6,553.45**
 * **Invested Equities:** **zł 400,220.18** *(12 active companies; 0 speculative microcaps remaining)*
-* **Cash Balance (Main Pot):** **zł 82,131.19** *(plus ~zł 7,563.00 in spending pot / secondary balances)*
+* **Cash Balance (Main Pot):** **zł 82,131.19** *(plus ~zł 7,563.00 in spending pot — serves as your **only emergency & liquidity buffer**; no separate external buffer)*
 
 ### Active Holdings Breakdown (Verified Live Dec 13, 2026)
 
@@ -188,9 +188,9 @@ Between November 5 and December 13, 2026, you executed a major **portfolio clean
 | **Freedom24 (`304797`)** | $70,386.25 | $216.42 | **$70,602.67** | 30.6% | Dec 14, 2026 |
 | **Interactive Brokers (`U3527765`)** | $34,491.10 | $279.60 *($99.63 + £139.63)* | **$34,787.45** *(Net Liq)* | 15.1% | Dec 14, 2026 |
 | **eToro** | $6,250.57 | $861.77 | **$7,112.33** | 3.1% | Dec 14, 2026 |
-| **Total Investable Portfolio** | **$207,916.36** | **$21,220.23** *(ex spending pot)* | **$230,982.35** *(~zł 955,112)* | **100%** | **Dec 13–14, 2026** |
-| *External Emergency Buffer* | — | *$50,000.00* | *$50,000.00* | *(untouchable)* | — |
-| **Total Liquid + Invested Net Worth** | — | — | **$280,982.35** | — | — |
+| **Total Portfolio** | **$207,916.36** | **$21,220.23** *(ex spending pot)* | **$230,982.35** *(~zł 955,112)* | **100%** | **Dec 13–14, 2026** |
+
+* **Liquidity / Emergency Buffer Note:** There is no separate external emergency fund. Your **Trading 212 cash** (**zł 82,131.19 / ~$19,862** Main Pot + **~zł 7,563 / ~$1,829** Spending Pot ≈ **~$21,691** total) is your **sole emergency & liquidity buffer** and should not be treated as unconstrained dry powder.
 
 ### 9.2. Global Berkshire Hathaway (`BRK.B`) Core Holding (330 Shares — Exact Cost Basis)
 

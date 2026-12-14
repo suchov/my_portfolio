@@ -10,16 +10,14 @@ tax_jurisdiction: "PL"
 capital_gains_tax_rate: 0.19
 
 cash_reserves:
-  external_emergency_buffer:
-    amount: 50000.0
-    currency: "USD"
-    purpose: "6 months living expenses (outside portfolio, untouchable)"
+  note: "No separate external emergency fund — Trading 212 cash is the sole emergency & liquidity buffer."
   broker_investable_cash:
     - broker: "Trading 212"
       amount: 82131.19
       currency: "PLN"
-      as_of: "2026-12-14"
-      note: "Main pot cash verified live on Trading 212 (total account value zł 489,914.37; invested zł 400,220.18; ~zł 7,563 in spending pot)"
+      as_of: "2026-12-13"
+      role: "emergency_and_liquidity_buffer"
+      note: "Sole emergency & liquidity buffer — Main pot cash verified live on Trading 212 (total account value zł 489,914.37; invested zł 400,220.18; ~zł 7,563 in spending pot)"
     - broker: "Interactive Brokers"
       account_id: "U3527765"
       amount: 279.60
